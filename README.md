@@ -1,1 +1,3 @@
-# MonuCare_Aplicatia
+# MonuCare
+
+Bachelor's Degree Project
